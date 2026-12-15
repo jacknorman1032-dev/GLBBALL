@@ -122,3 +122,4 @@ All titles and runner-ups match MHSAA's past-champions page (checked Oct 28, 202
 - 2026-27 games through Dec. 13 for Williamston, East Lansing, Sexton, Grand Ledge, Waverly, Holt, Okemos, Everett, DeWitt, Haslett, Mason and Eastern. The 2026 Moneyball Tip-Off Classic was at Lansing Everett (Everett's own game there is listed as a home game, as Eastern's was in 2025-26).
 Game logs: the 2026-27 season was written into each school's existing `game-logs/*_games.json`; new logs `lansingcatholic_games.json`, `portland_games.json`, `charlotte_games.json` and `eastern_games.json` are exports of those schools' full game lists from the live page.
 - Cason Carswell (Mason, 2025) profile: son of Chad Chadwell (Mason, 1997-98 honors) (Jack, Dec. 14, 2026). Live version 1797305250-286a.
+- Waverly notable player added: Muhsin Muhammad (1991; CAC honorable mention 1990-91; NFL receiver), from Wikipedia (Jack, Dec. 14, 2026). Live version 1797305581-5e36.
