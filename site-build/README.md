@@ -123,3 +123,4 @@ All titles and runner-ups match MHSAA's past-champions page (checked Oct 28, 202
 Game logs: the 2026-27 season was written into each school's existing `game-logs/*_games.json`; new logs `lansingcatholic_games.json`, `portland_games.json`, `charlotte_games.json` and `eastern_games.json` are exports of those schools' full game lists from the live page.
 - Cason Carswell (Mason, 2025) profile: son of Chad Chadwell (Mason, 1997-98 honors) (Jack, Dec. 14, 2026). Live version 1797305250-286a.
 - Waverly notable player added: Muhsin Muhammad (1991; CAC honorable mention 1990-91; NFL receiver), from Wikipedia (Jack, Dec. 14, 2026). Live version 1797305581-5e36.
+- 1983-84 all-conference teams (CAC, Capital Circuit, Mid-Michigan B for St. Johns, Ingham County League) from the Lansing State Journal 'All League' list, March 30, 1984, p. 19 (clipping from Jack, Dec. 15, 2026). 41 picks for site schools; others listed in each league's note. Live version 1797389290-1d15.
